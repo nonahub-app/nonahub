@@ -2,13 +2,13 @@
 
 Nona ist ein persönlicher Assistent für den Mac. Du bringst deine eigene KI über OpenRouter mit, Gespräche und Daten bleiben auf deinem Mac. Was du schreibst, geht zum Antworten an OpenRouter.
 
-**[NonaHub herunterladen](https://github.com/nonahub-app/nonahub/releases/latest/download/NonaHub-Test.zip)** (42 MB)
+**[NonaHub herunterladen](https://github.com/nonahub-app/nonahub/releases/latest/download/NonaHub-App.zip)** (42 MB)
 
 Voraussetzung: ein Mac mit Apple-Chip (M1 oder neuer) und macOS 14 oder neuer.
 
 ## So geht es los
 
-1. `NonaHub-Test.zip` herunterladen und doppelklicken.
+1. `NonaHub-App.zip` herunterladen und doppelklicken.
 2. „NonaHub Test“ in den Ordner „Programme“ ziehen und öffnen. Der Mac warnt, weil die App noch nicht von Apple geprüft ist. Auf „Fertig“ klicken, nicht auf „In den Papierkorb legen“.
 3. Systemeinstellungen, „Datenschutz & Sicherheit“, ganz unten „Dennoch öffnen“. Das ist nur einmal nötig.
 4. In NonaHub auf „Verbinden“ klicken. Im Browser bei OpenRouter anmelden, Guthaben aufladen und die Grenze bestätigen.
