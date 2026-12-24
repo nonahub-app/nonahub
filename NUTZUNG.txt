@@ -1,0 +1,13 @@
+NonaHub (Testfassung)
+© 2026 lxndrhbrt. Alle Rechte vorbehalten.
+
+Erlaubt ist, NonaHub privat zu benutzen und auszuprobieren.
+Weitergeben, veröffentlichen, verkaufen oder verändern ist nur mit Zustimmung von lxndrhbrt erlaubt.
+Es ist eine Testfassung und kann Fehler enthalten.
+
+Bausteine anderer
+Das oben Gesagte gilt nur für den eigenen Teil von NonaHub. Mitgelieferte Bausteine anderer behalten ihre eigenen
+Lizenzen und alle Rechte, die diese einräumen. Die Lizenztexte liegen in der App unter Contents/Resources/app/lib
+(je Baustein im Ordner mit der Endung .dist-info) und Contents/Resources/python (Python selbst).
+Zwei Bausteine stehen unter der GNU LGPL, Version 3 oder neuer: recurring-ical-events und x-wr-timezone.
+Sie liegen als lesbare Dateien im selben Ordner und dürfen nach dieser Lizenz verändert und ausgetauscht werden.
