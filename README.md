@@ -1,6 +1,6 @@
-# NonaHub (Testfassung)
+# NonaHub
 
-Nona ist ein persönlicher Assistent für den Mac. Du bringst deine eigene KI über OpenRouter mit, Gespräche und Daten bleiben auf deinem Mac. Was du schreibst, geht zum Antworten an OpenRouter.
+Nona ist ein persönlicher Assistent für den Mac. Dies ist eine erste Testfassung. Du bringst deine eigene KI über OpenRouter mit, Gespräche und Daten bleiben auf deinem Mac. Was du schreibst, geht zum Antworten an OpenRouter.
 
 **[NonaHub herunterladen](https://github.com/nonahub-app/nonahub/releases/latest/download/NonaHub-App.zip)** (42 MB)
 
