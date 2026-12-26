@@ -18,7 +18,7 @@ Voraussetzung: ein Mac mit Apple-Chip (M1 oder neuer) und macOS 14 oder neuer.
 
 ## Neues Design
 
-NonaHub hat ein neues Neumorphismus-Design (Soft UI) für den Mac, das Web und die native iPhone-App. Die Flächen sind matt, hell in `#e6e9ef` und dunkel in `#2c3038`. Licht kommt weich von links oben: Karten und Knöpfe liegen erhaben, Eingabefelder sind eingelassen.
+NonaHub hat ein neues Neumorphismus-Design (Soft UI) für den Mac und die mobile Web-Ansicht. Die Flächen sind matt, hell in `#e6e9ef` und dunkel in `#2c3038`. Licht kommt weich von links oben: Karten und Knöpfe liegen erhaben, Eingabefelder sind eingelassen.
 
 Als Akzent bleibt das warme Kupfer von NonaHub (`#ff6b1a`). Auf den Hauptknöpfen liegt ein sanfter, hinterleuchteter Schein.
 
