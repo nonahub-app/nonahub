@@ -14,6 +14,35 @@ Das Video zeigt die echte Oberfläche mit erfundenen Daten.
 
 Voraussetzung: ein Mac mit Apple-Chip (M1 oder neuer) und macOS 14 oder neuer.
 
+## Neues Design
+
+NonaHub hat ein neues Neumorphismus-Design (Soft UI) für den Mac, das Web und die native iPhone-App. Die Flächen sind matt, hell in `#e6e9ef` und dunkel in `#2c3038`. Licht kommt weich von links oben: Karten und Knöpfe liegen erhaben, Eingabefelder sind eingelassen.
+
+Als Akzent bleibt das warme Kupfer von NonaHub (`#ff6b1a`). Auf den Hauptknöpfen liegt ein sanfter, hinterleuchteter Schein.
+
+Zum Sprechen mit Nona gibt es ein neues Symbol mit fünf Wellen. Es unterscheidet sich klar vom Diktat.
+
+Die Bilder zeigen die neue Oberfläche mit Beispieldaten.
+
+<table>
+  <tr>
+    <td align="center"><img src="images/desktop-light.png" alt="NonaHub am Desktop, heller Modus" width="420"></td>
+    <td align="center"><img src="images/desktop-dark.png" alt="NonaHub am Desktop, dunkler Modus" width="420"></td>
+  </tr>
+  <tr>
+    <td align="center">Desktop, hell</td>
+    <td align="center">Desktop, dunkel</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/mobile-light.png" alt="NonaHub am Handy, heller Modus" width="200"></td>
+    <td align="center"><img src="images/mobile-dark.png" alt="NonaHub am Handy, dunkler Modus" width="200"></td>
+  </tr>
+  <tr>
+    <td align="center">Handy, hell</td>
+    <td align="center">Handy, dunkel</td>
+  </tr>
+</table>
+
 ## So geht es los
 
 1. `NonaHub-App0.1.zip` herunterladen und doppelklicken.
