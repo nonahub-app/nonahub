@@ -1,5 +1,7 @@
 # NonaHub
 
+> **NonaHub:** Kein lautes Werkzeug, das dich herumkommandiert, sondern ein persönlicher Knotenpunkt, der die ganze Unruhe sammelt, sortiert und dir in einem ruhigen Satz zurückgibt, was gerade wirklich zählt. Und das Schönste daran: Der Raum gehört dir — egal ob das kleine Licht darin am Ende Nona heißt.
+
 Nona ist ein persönlicher Assistent für den Mac. Dies ist eine erste Testfassung. Du bringst deine eigene KI über OpenRouter mit, Gespräche und Daten bleiben auf deinem Mac. Was du schreibst, geht zum Antworten an OpenRouter.
 
 https://github.com/user-attachments/assets/1809a2ea-9288-40c0-8d59-6a1c5e999018
